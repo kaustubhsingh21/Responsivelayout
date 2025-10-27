@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Layout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">I'm Header</header>
+    <div class="container">
+        <aside class="left-sidebar">I'm Left Sidebar</aside>
+        <main class="content">
+            <nav class="nav">
+                <a href="#">Home</a>
+                <a href="#">Products</a>
+                <a href="#">Contacts</a>
+            </nav>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non quam vel felis dictum ornare.</p>
+        </main>
+        <aside class="right-sidebar">I'm Right Sidebar</aside>
+    </div>
+    <footer class="footer">I'm Footer</footer>
+</body>
+</html>
